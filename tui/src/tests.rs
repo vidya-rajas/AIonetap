@@ -156,6 +156,20 @@ fn links() {
     }
 }
 
+#[test]
+fn bundled_licenses_are_discoverable() {
+    let text = license_text();
+    for notice in [
+        "MIT + NO CLAUDE License (MITNC-1.0)",
+        "MIT License",
+        "Copyright (c) 2025 saladday",
+        "Apache License",
+        "Windows x64 · Rust dependencies",
+    ] {
+        assert!(text.contains(notice), "missing bundled license notice {notice}");
+    }
+}
+
 // Optional fixture for reproducible screenshots without launching a child task.
 #[test]
 fn export_home_frame() {

@@ -37,6 +37,19 @@ impl Drop for Screen {
     }
 }
 
+fn license_text() -> String {
+    [
+        include_str!("../../LICENSE"),
+        include_str!("../../CC-Switch-LICENSE.txt"),
+        include_str!("../../licenses/CC-Switch-CLI-MIT.txt"),
+        include_str!("../../licenses/Scoop.txt"),
+        include_str!("../../licenses/llama.cpp-MIT.txt"),
+        include_str!("../../licenses/Qwen3-Apache-2.0.txt"),
+        include_str!("../../licenses/TUI-Windows.txt"),
+    ]
+    .join("\n\n")
+}
+
 // A separate screen lifetime per task gives interactive children an ordinary
 // console with normal input, scrollback, cursor and Ctrl+C handling.
 fn pick(app: &mut App) -> io::Result<Option<engine::Job>> {
@@ -123,13 +136,7 @@ fn run() -> io::Result<ExitCode> {
                 return Ok(ExitCode::SUCCESS);
             }
             "--licenses" => {
-                println!(
-                    "{}\n{}\n{}\n{}",
-                    include_str!("../../CC-Switch-LICENSE.txt"),
-                    include_str!("../../licenses/CC-Switch-CLI-MIT.txt"),
-                    include_str!("../../licenses/Scoop.txt"),
-                    include_str!("../../licenses/TUI-Windows.txt")
-                );
+                print!("{}", license_text());
                 return Ok(ExitCode::SUCCESS);
             }
             "--help" | "-h" => {

@@ -84,7 +84,7 @@ python -B offline.py win-x64 --portable
 python -B offline.py win-x64 --tui site/startAIonetap.exe --include-switch
 ```
 
-可用 `--help` 查看模块 ID，`--licenses` 查看第三方声明。程序发布前应独立审查清单与脚本。Rust 源码保留非 Windows 系统的 Bash 分支，本版只编译和实测了 Windows x64。使用其他平台请优先选用原有脚本。
+可用 `--help` 查看模块 ID，`--licenses` 查看项目 MITNC-1.0 正文及随包的第三方声明。程序发布前应独立审查清单与脚本。Rust 源码保留非 Windows 系统的 Bash 分支，本版只编译和实测了 Windows x64。使用其他平台请优先选用原有脚本。
 
 ## 脚本与短命令
 
