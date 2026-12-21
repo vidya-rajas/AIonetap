@@ -125,6 +125,7 @@ def main():
             if args.tui:
                 z.write(args.tui, "startAIonetap.exe")
             z.write(ROOT/"CC-Switch-LICENSE.txt","licenses/CC-Switch-LICENSE.txt")
+            z.write(ROOT/"LICENSE","LICENSE")
             if args.cli_kit:
                 z.write(ROOT/"launch"/"CLI.md","README.md")
             elif args.portable:
