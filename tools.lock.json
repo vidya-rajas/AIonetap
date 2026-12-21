@@ -1,0 +1,392 @@
+[
+  {
+    "tool": "pi",
+    "version": "v1.10.0",
+    "platform": "darwin-arm64",
+    "url": "https://github.com/earendil-works/pi/releases/download/v1.10.0/pi-darwin-arm64.tar.gz",
+    "digest": "f62b267c3f5a47b5cf2c560f883b599f530be1729e5a33b4df4769e9b32b1f8f",
+    "mb": 49
+  },
+  {
+    "tool": "pi",
+    "version": "v1.10.0",
+    "platform": "darwin-x64",
+    "url": "https://github.com/earendil-works/pi/releases/download/v1.10.0/pi-darwin-x64.tar.gz",
+    "digest": "ef00212bb6347f81c9c0ab1fde4d07ba958ffb26078e07e6c6202ab1907fe4e6",
+    "mb": 51
+  },
+  {
+    "tool": "pi",
+    "version": "v1.10.0",
+    "platform": "linux-arm64",
+    "url": "https://github.com/earendil-works/pi/releases/download/v1.10.0/pi-linux-arm64.tar.gz",
+    "digest": "8a481b3a167f8442813e2263b1f6025a99480ac39b1d02f841b4627a8b2aaaba",
+    "mb": 59
+  },
+  {
+    "tool": "pi",
+    "version": "v1.10.0",
+    "platform": "linux-x64",
+    "url": "https://github.com/earendil-works/pi/releases/download/v1.10.0/pi-linux-x64.tar.gz",
+    "digest": "9d3ab63c88f9974b74526b206592f50b2ef6e5858a5016d174a0234b28a6bd82",
+    "mb": 60
+  },
+  {
+    "tool": "pi",
+    "version": "v1.10.0",
+    "platform": "win-arm64",
+    "url": "https://github.com/earendil-works/pi/releases/download/v1.10.0/pi-windows-arm64.zip",
+    "digest": "28cd1c08118f53f643067af6f10b035cfa23138613da4356f67543400ed6f527",
+    "mb": 57
+  },
+  {
+    "tool": "pi",
+    "version": "v1.10.0",
+    "platform": "win-x64",
+    "url": "https://github.com/earendil-works/pi/releases/download/v1.10.0/pi-windows-x64.zip",
+    "digest": "ebfb395df6253aebf410f1efb27c8bc763d126b525f6a6b0adef6b952e5761cb",
+    "mb": 63
+  },
+  {
+    "tool": "omp",
+    "version": "v19.8.6",
+    "platform": "darwin-arm64",
+    "url": "https://github.com/can1357/oh-my-pi/releases/download/v19.8.6/omp-darwin-arm64",
+    "digest": "de4fa2003e334dcf82eaef09349a62117fb0d822e4d280b785dfa7560f52e26f",
+    "mb": 308
+  },
+  {
+    "tool": "omp",
+    "version": "v19.8.6",
+    "platform": "darwin-x64",
+    "url": "https://github.com/can1357/oh-my-pi/releases/download/v19.8.6/omp-darwin-x64",
+    "digest": "cd9315fb929cfd2028ce9e1538c92184465e6e3fe5ab3b2b8e8ea944f9bc658e",
+    "mb": 322
+  },
+  {
+    "tool": "omp",
+    "version": "v19.8.6",
+    "platform": "linux-arm64",
+    "url": "https://github.com/can1357/oh-my-pi/releases/download/v19.8.6/omp-linux-arm64",
+    "digest": "f10129bb10f23627e532d045ea83163c5e6d02ed6d9c2579377f43488cc2f1db",
+    "mb": 329
+  },
+  {
+    "tool": "omp",
+    "version": "v19.8.6",
+    "platform": "linux-x64",
+    "url": "https://github.com/can1357/oh-my-pi/releases/download/v19.8.6/omp-linux-x64",
+    "digest": "db61442cb892ff15771242432255121a56adc16f8204dbe0f4fd8dc042e36d14",
+    "mb": 332
+  },
+  {
+    "tool": "omp",
+    "version": "v19.8.6",
+    "platform": "win-arm64",
+    "url": "https://github.com/can1357/oh-my-pi/releases/download/v19.8.6/omp-windows-arm64.exe",
+    "digest": "7ad80bd0fcec4b2df483593c5c3381367f8a259ce9aae621bc7933189fe447c9",
+    "mb": 319
+  },
+  {
+    "tool": "omp",
+    "version": "v18.0.11",
+    "platform": "win-x64",
+    "url": "https://github.com/can1357/oh-my-pi/releases/download/v18.0.11/omp-windows-x64.exe",
+    "digest": "3402325fff22ab8972d890af28ca4ea6670bfc43aa5a9042b9b02b7ab93e6f6a",
+    "mb": 159
+  },
+  {
+    "tool": "dsh",
+    "version": "0.3.0rc2",
+    "platform": "darwin-arm64",
+    "url": "https://files.pythonhosted.org/packages/1d/6e/e0d1f82df04b39c37602639ce1bac535ac50af85ad170ebc958a3a99aaeb/deepseek_harness_runtime_bin-0.3.0rc2-py3-none-macosx_14_0_arm64.whl",
+    "digest": "cbfe724a8e6a7a1e8b414cd9e92581e6b0810669642677f08cfaf698b8708bbd",
+    "mb": 96
+  },
+  {
+    "tool": "dsh",
+    "version": "0.3.0rc2",
+    "platform": "darwin-x64",
+    "url": "https://files.pythonhosted.org/packages/9d/cb/d216240164ebf6cdfd89f8439c10f8e2520eadd86f947e30baaba08cc347/deepseek_harness_runtime_bin-0.3.0rc2-py3-none-macosx_14_0_x86_64.whl",
+    "digest": "2f37eb8bbefbf6a79a3ddbe40eb0304b800b4490125d149f96c8952a8d50bd78",
+    "mb": 100
+  },
+  {
+    "tool": "dsh",
+    "version": "0.3.0rc2",
+    "platform": "linux-arm64",
+    "url": "https://files.pythonhosted.org/packages/00/31/da1da50dc43c6935ce659be36f25bdb8839db622559ac8abe1e95bf4ff5e/deepseek_harness_runtime_bin-0.3.0rc2-py3-none-manylinux_2_28_aarch64.whl",
+    "digest": "b6225ac93026a9ca7099cf0b16a14334d1204f22bf60c51b7424cf880d118361",
+    "mb": 104
+  },
+  {
+    "tool": "dsh",
+    "version": "0.3.0rc2",
+    "platform": "linux-x64",
+    "url": "https://files.pythonhosted.org/packages/d7/8d/034bc821889eb3e968c095313e6328450337c910391fef5f91fcd2e13e57/deepseek_harness_runtime_bin-0.3.0rc2-py3-none-manylinux_2_28_x86_64.whl",
+    "digest": "3f51e90feff92d57b19ddc9a4efbd353c03fef077c4541cc7a6f51ae2c9d44a6",
+    "mb": 102
+  },
+  {
+    "tool": "dsh",
+    "version": "0.3.0rc2",
+    "platform": "win-x64",
+    "url": "https://files.pythonhosted.org/packages/08/8b/14c50463b89eb3da57555e471ed0a1051a85d4bb48da967fe6538f5c1082/deepseek_harness_runtime_bin-0.3.0rc2-py3-none-win_amd64.whl",
+    "digest": "869fa6783aaf9034771276c6550729380be4cb2414c80a53f5443f076ee1884c",
+    "mb": 92
+  },
+  {
+    "tool": "scoopcore",
+    "version": "v0.6.0",
+    "platform": "win-arm64",
+    "url": "https://github.com/ScoopInstaller/Scoop/archive/scoop-v0.6.0.zip",
+    "digest": "77fa70f3133c70a7b17698235130767c3301d072c7ba2deaa2c939014e380875",
+    "mb": 2
+  },
+  {
+    "tool": "scoopcore",
+    "version": "v0.6.0",
+    "platform": "win-x64",
+    "url": "https://github.com/ScoopInstaller/Scoop/archive/scoop-v0.6.0.zip",
+    "digest": "77fa70f3133c70a7b17698235130767c3301d072c7ba2deaa2c939014e380875",
+    "mb": 2
+  },
+  {
+    "tool": "switch",
+    "platform": "darwin-arm64",
+    "version": "v5.13.0",
+    "url": "https://github.com/SaladDay/cc-switch-cli/releases/download/v5.13.0/cc-switch-cli-darwin-arm64.tar.gz",
+    "digest": "80015d13235587ff8817848ba744dde716d73bc624debed8ee028eb1307fe91f",
+    "mb": 9
+  },
+  {
+    "tool": "switch",
+    "platform": "darwin-x64",
+    "version": "v5.13.0",
+    "url": "https://github.com/SaladDay/cc-switch-cli/releases/download/v5.13.0/cc-switch-cli-darwin-x64.tar.gz",
+    "digest": "1c8ff8b8337fbed27f57e7a20bdc26be3b0bfa6e8837854f147641dfa8dd93e8",
+    "mb": 10
+  },
+  {
+    "tool": "switch",
+    "platform": "linux-arm64",
+    "version": "v5.13.0",
+    "url": "https://github.com/SaladDay/cc-switch-cli/releases/download/v5.13.0/cc-switch-cli-linux-arm64-musl.tar.gz",
+    "digest": "56ba6479c66078685d1cb23ac10c71fe44141c02cf84083fb0d0bd1ab5079e35",
+    "mb": 9
+  },
+  {
+    "tool": "switch",
+    "platform": "linux-x64",
+    "version": "v5.13.0",
+    "url": "https://github.com/SaladDay/cc-switch-cli/releases/download/v5.13.0/cc-switch-cli-linux-x64-musl.tar.gz",
+    "digest": "ab7445fd71fff0f61a52356e87f198d5f1aaab6da6dd28eaf9cc7f68118bcf71",
+    "mb": 10
+  },
+  {
+    "tool": "switch",
+    "platform": "win-x64",
+    "version": "v5.13.0",
+    "url": "https://github.com/SaladDay/cc-switch-cli/releases/download/v5.13.0/cc-switch-cli-windows-x64.zip",
+    "digest": "51c6d5ec9edf9b3423e9e6004ad1feb10bf2c6da6fd84f5470b5b4c2917e02ce",
+    "mb": 9
+  },
+  {
+    "tool": "codex",
+    "version": "rust-v0.179.0",
+    "platform": "win-x64",
+    "url": "https://registry.npmjs.org/@openai/codex/-/codex-0.179.0-win32-x64.tgz",
+    "digest": "fb93d6a12cdcccfe29ab9222053492c9099ed246e9601458a8a6e967c971907dc89c46bddd694785810027fc967a6d73136fd86e81de178860a120bc023fa676",
+    "mb": 172,
+    "previous_digest": "8de841b1c6a3615a95f573ea20825d8b1f7f3c545a8dc6ebc5c1e0fcb0c1cf16"
+  },
+  {
+    "tool": "claude",
+    "version": "2.1.353",
+    "platform": "win-x64",
+    "url": "https://registry.npmjs.org/@anthropic-ai/claude-code-win32-x64/-/claude-code-win32-x64-2.1.353.tgz",
+    "digest": "bc489bbb05ff947f553864ff03898e49302535229e76e63da34bc84129c508a6dcdfc19caecea16c8bae50a7dd025947f0c7ba9df3b6fecffe771ac17c233c4a",
+    "mb": 168
+  },
+  {
+    "tool": "node",
+    "version": "v24.24.0",
+    "platform": "win-x64",
+    "url": "https://nodejs.org/dist/v24.24.0/node-v24.24.0-win-x64.zip",
+    "digest": "97cde0e6f2bfc44422cdb37ea507ca06f257b8bd70852ee532d44684e46561fc",
+    "mb": 40
+  },
+  {
+    "tool": "llama",
+    "version": "b13559",
+    "platform": "win-x64",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13559/llama-b13559-bin-win-cpu-x64.zip",
+    "digest": "12006875947be52fd210d0b764162e86838ad7624d6e837f9978f5da8a8c8344",
+    "mb": 28
+  },
+  {
+    "tool": "codex",
+    "version": "rust-v0.179.0",
+    "platform": "win-arm64",
+    "url": "https://registry.npmjs.org/@openai/codex/-/codex-0.179.0-win32-arm64.tgz",
+    "digest": "a83d67a2e92aa29997406ecf5f3b4b90418540655919c93e02c479c0e832cc72f79e6487cd3903e7c204875785c0708eba3e1f61c4dd2c39e8ea5a9cd5de7585",
+    "mb": 192,
+    "previous_digest": "0e5247554fdec87255c6c3d660e9f73ed5ed2d5728480d93fc808a7c3778ce6c"
+  },
+  {
+    "tool": "claude",
+    "version": "2.1.353",
+    "platform": "win-arm64",
+    "url": "https://registry.npmjs.org/@anthropic-ai/claude-code-win32-arm64/-/claude-code-win32-arm64-2.1.353.tgz",
+    "digest": "d27341d713bc54779dfc170e1755deac6ca9f0bbda7d6c921381ed8429742abe255676d1bb10efc638686db4b9a79d3bf7a850c44750103adb7def509597ff6e",
+    "mb": 180
+  },
+  {
+    "tool": "node",
+    "version": "v24.24.0",
+    "platform": "win-arm64",
+    "url": "https://nodejs.org/dist/v24.24.0/node-v24.24.0-win-arm64.zip",
+    "digest": "e182bd1026a6811c5ef22d8380dcc0bbb78006f752ee911f830f9b418e0da22f",
+    "mb": 40
+  },
+  {
+    "tool": "llama",
+    "version": "b13559",
+    "platform": "win-arm64",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13559/llama-b13559-bin-win-cpu-arm64.zip",
+    "digest": "f70430b18f0005572e36eca161ea98446b8ec534d576eba19bdd8195831c28cd",
+    "mb": 16
+  },
+  {
+    "tool": "codex",
+    "version": "rust-v0.179.0",
+    "platform": "linux-x64",
+    "url": "https://registry.npmjs.org/@openai/codex/-/codex-0.179.0-linux-x64.tgz",
+    "digest": "e3edec707b872f22e4c2f7ae20489f4ef05e349abe3fae98d52fdefdbe83849d3b7a0a1bb34ca37cba83b7878b82b287a868e364e6463c2ec3e84c6519604ca8",
+    "mb": 198,
+    "previous_digest": "415bdd1152999b6d54c36986fb8f0b6fcf0ed6dfd1fdeab6f3137273cf1eb3cf"
+  },
+  {
+    "tool": "claude",
+    "version": "2.1.353",
+    "platform": "linux-x64",
+    "url": "https://registry.npmjs.org/@anthropic-ai/claude-code-linux-x64/-/claude-code-linux-x64-2.1.353.tgz",
+    "digest": "2cb56b6e8e49e03e3fffa23b7488230728966b5d5c2934b852b8fad4bc84e39e0f47ca1ae239e9f719835ea4e2859f6a77ab6f1a155ac701ef501b0cda1b6a72",
+    "mb": 180
+  },
+  {
+    "tool": "node",
+    "version": "v24.24.0",
+    "platform": "linux-x64",
+    "url": "https://nodejs.org/dist/v24.24.0/node-v24.24.0-linux-x64.tar.gz",
+    "digest": "dde10a3a9dc4b3a942ecd0aef322dd9ed3ad869eebe7988cfba8101efd6ea937",
+    "mb": 40
+  },
+  {
+    "tool": "llama",
+    "version": "b13559",
+    "platform": "linux-x64",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13559/llama-b13559-bin-ubuntu-x64.tar.gz",
+    "digest": "d631ae492143ce7c059d2625c33a729a91aa22a75b2c14392dee2ccea6b79ecb",
+    "mb": 25
+  },
+  {
+    "tool": "codex",
+    "version": "rust-v0.179.0",
+    "platform": "linux-arm64",
+    "url": "https://registry.npmjs.org/@openai/codex/-/codex-0.179.0-linux-arm64.tgz",
+    "digest": "942f2bbbbf41aac338e4c812e460fba1160ab9c469ecaacaad23e493d58c79c3993c9d8cf4741cfd10079fb92e8ef7af4b9503406d5df9e04013102f2fd8d3ce",
+    "mb": 200,
+    "previous_digest": "2e03124a73bd05e332fca1d82beccdcdc05890ec3629fba919aa4044bec7d179"
+  },
+  {
+    "tool": "claude",
+    "version": "2.1.353",
+    "platform": "linux-arm64",
+    "url": "https://registry.npmjs.org/@anthropic-ai/claude-code-linux-arm64/-/claude-code-linux-arm64-2.1.353.tgz",
+    "digest": "88c792e0d4dd8cdca9a2a31447e9bfb6b23bd90155685b4dc4a3ba5ac38792c0d4dcaf982cd05cef9f40dddc62cf9a9f200c6ca651257f396a31073e194eea9d",
+    "mb": 180
+  },
+  {
+    "tool": "node",
+    "version": "v24.24.0",
+    "platform": "linux-arm64",
+    "url": "https://nodejs.org/dist/v24.24.0/node-v24.24.0-linux-arm64.tar.gz",
+    "digest": "b6f6681e3560e4d61ffbcd6686e25640624276f4b6b28015647bbeee0fb9a5a8",
+    "mb": 40
+  },
+  {
+    "tool": "llama",
+    "version": "b13559",
+    "platform": "linux-arm64",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13559/llama-b13559-bin-ubuntu-arm64.tar.gz",
+    "digest": "26f4b72cd67496696aa20777aa7920829bc33f42b44e5841a2d013d00f2e9500",
+    "mb": 21
+  },
+  {
+    "tool": "codex",
+    "version": "rust-v0.179.0",
+    "platform": "darwin-x64",
+    "url": "https://registry.npmjs.org/@openai/codex/-/codex-0.179.0-darwin-x64.tgz",
+    "digest": "93451c379f9835c383eccb1148ff2686129189df36feb46bb08460126c51bf6ae6ea97a4eeb3905457bbbb05b208ba503d0b7e1f6c69282faed686121da35291",
+    "mb": 191,
+    "previous_digest": "5010d99ff76640592280ef1a9af4b784ea7dd035baddca03894bc32892c03f61"
+  },
+  {
+    "tool": "claude",
+    "version": "2.1.353",
+    "platform": "darwin-x64",
+    "url": "https://registry.npmjs.org/@anthropic-ai/claude-code-darwin-x64/-/claude-code-darwin-x64-2.1.353.tgz",
+    "digest": "c7de6dc1664b8190f725b9c3e190ab7aeb191a307a5f73cf536d23f4b3390053de7b304e729e4cbf52414a3f9196b264822b2f9f2843b0ceb7284d2620c87327",
+    "mb": 180
+  },
+  {
+    "tool": "node",
+    "version": "v24.24.0",
+    "platform": "darwin-x64",
+    "url": "https://nodejs.org/dist/v24.24.0/node-v24.24.0-darwin-x64.tar.gz",
+    "digest": "584e8ea7a28ae61bd74d550c23883026b6febf7c0def35588a0ff62128875272",
+    "mb": 40
+  },
+  {
+    "tool": "codex",
+    "version": "rust-v0.179.0",
+    "platform": "darwin-arm64",
+    "url": "https://registry.npmjs.org/@openai/codex/-/codex-0.179.0-darwin-arm64.tgz",
+    "digest": "24eccc6bfb92c02d471f8aa7c8db5617d32be5cc23175644c82f8995a8488dad77681c3c2b5ac429d48985849475d1b66a9ad4c256883c702d8ecf104908e732",
+    "mb": 176,
+    "previous_digest": "f5ddaf7d46079c0129c96a7f338aaa45720dc01ff0c27354c211e7beeecc9333"
+  },
+  {
+    "tool": "claude",
+    "version": "2.1.353",
+    "platform": "darwin-arm64",
+    "url": "https://registry.npmjs.org/@anthropic-ai/claude-code-darwin-arm64/-/claude-code-darwin-arm64-2.1.353.tgz",
+    "digest": "a39bf37fd54a8303c697933797d385a20cf6e8023fc68f9b2fe8e37385b18b3233db0cbf8062288d3dde6b59d7dd46860caf5acb9525d46d292a127bf35784d6",
+    "mb": 180
+  },
+  {
+    "tool": "node",
+    "version": "v24.24.0",
+    "platform": "darwin-arm64",
+    "url": "https://nodejs.org/dist/v24.24.0/node-v24.24.0-darwin-arm64.tar.gz",
+    "digest": "a729e07b7a04780eaf657544ab0a6d6c25a64a06f835cbc4caf50d9fe4126e14",
+    "mb": 40
+  },
+  {
+    "tool": "llama",
+    "version": "b13559",
+    "platform": "darwin-arm64",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13559/llama-b13559-bin-macos-arm64.tar.gz",
+    "digest": "59fdff6b7407771bbeb3cfe7122fcb908193905ff8b2046467a87391c9f19d44",
+    "mb": 18
+  },
+  {
+    "tool": "qwen",
+    "version": "3-0.6B-Q8_0",
+    "platform": "all",
+    "url": "https://huggingface.co/Qwen/Qwen3-0.6B-GGUF/resolve/23749fefcc72300e3a2ad315e1317431b06b590a/Qwen3-0.6B-Q8_0.gguf",
+    "digest": "9465e63a22add5354d9bb4b99e90117043c7124007664907259bd16d043bb031",
+    "mb": 640
+  }
+]

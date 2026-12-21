@@ -1,0 +1,48 @@
+{
+  "mirror": "",
+  "switch": [
+    "https://ghproxy.net/https://github.com/SaladDay/cc-switch-cli/releases/download/{version}/{name}",
+    "https://gh-proxy.com/https://github.com/SaladDay/cc-switch-cli/releases/download/{version}/{name}"
+  ],
+  "llama": [
+    "https://gh-proxy.com/https://github.com/ggml-org/llama.cpp/releases/download/{version}/{name}",
+    "https://ghproxy.net/https://github.com/ggml-org/llama.cpp/releases/download/{version}/{name}"
+  ],
+  "codex": [
+    "https://registry.npmmirror.com/{path}",
+    "https://repo.nju.edu.cn/npm/{path}",
+    "https://registry.npmjs.org/{path}"
+  ],
+  "claude": [
+    "https://registry.npmmirror.com/{path}",
+    "https://repo.nju.edu.cn/npm/{path}",
+    "https://registry.npmjs.org/{path}"
+  ],
+  "node": [
+    "https://cdn.npmmirror.com/binaries/node/{version}/{name}",
+    "https://mirrors.tuna.tsinghua.edu.cn/nodejs-release/{version}/{name}",
+    "https://nodejs.org/dist/{version}/{name}"
+  ],
+  "qwen": [
+    "https://modelscope.cn/models/Qwen/Qwen3-0.6B-GGUF/resolve/master/{name}",
+    "https://hf-mirror.com/{path}",
+    "https://huggingface.co/{path}"
+  ],
+  "scoopcore": [
+    "https://ghproxy.net/https://github.com/ScoopInstaller/Scoop/archive/refs/tags/{version}.zip",
+    "https://gh-proxy.com/https://github.com/ScoopInstaller/Scoop/archive/refs/tags/{version}.zip"
+  ],
+  "pi": [
+    "https://ghproxy.net/https://github.com/{path}",
+    "https://gh-proxy.com/https://github.com/{path}"
+  ],
+  "omp": [
+    "https://ghproxy.net/https://github.com/{path}",
+    "https://gh-proxy.com/https://github.com/{path}"
+  ],
+  "dsh": [
+    "https://mirrors.tuna.tsinghua.edu.cn/pypi/web/{path}",
+    "https://mirrors.bfsu.edu.cn/pypi/web/{path}",
+    "https://files.pythonhosted.org/{path}"
+  ]
+}

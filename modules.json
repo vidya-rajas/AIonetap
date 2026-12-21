@@ -1,0 +1,139 @@
+[
+  {
+    "id": "switch",
+    "title": "CC Switch CLI",
+    "requires": [],
+    "label": "CC Switch CLI",
+    "tag": "服务管理",
+    "summary": "安装或启动社区版命令行工具，管理编程助手的服务商与模型。",
+    "note": "来自 SaladDay/cc-switch-cli。启动前建议备份已有配置。无需安装桌面应用。",
+    "section": "配置服务"
+  },
+  {
+    "id": "providers",
+    "title": "中转站与模型目录",
+    "requires": [],
+    "label": "中转站与模型",
+    "tag": "服务管理",
+    "summary": "按站名或域名查找 CC Switch 预设，也可以输入自己的网址。",
+    "note": "登录后在站点创建密钥。使用第三方服务前，请自行核实域名和费用。",
+    "guide": {
+      "rank": 50,
+      "label": "查找服务商和模型"
+    }
+  },
+  {
+    "id": "mirrors",
+    "title": "MirrorZ 永久换源与恢复",
+    "requires": [],
+    "label": "MirrorZ 永久换源",
+    "tag": "系统设置",
+    "summary": "为 npm、pnpm、pip 或 Windows 系统 Scoop 选择持久镜像，也可恢复。",
+    "note": "系统 Scoop 只更改核心及官方软件清单的更新源。独立 Scoop 的安装包镜像按 M 设置。"
+  },
+  {
+    "id": "local",
+    "title": "本地对话 · 无需密钥",
+    "requires": [],
+    "label": "本地对话",
+    "tag": "无需账号",
+    "summary": "在本机使用 Qwen3 小模型，无需账号。适合简单问答，重要内容请核实。",
+    "note": "首次约 670 MB，建议 4 GB 内存、2.2 GB 可用空间。输入 /exit 结束。",
+    "section": "开始使用",
+    "guide": {
+      "rank": 30,
+      "label": "自由聊天"
+    }
+  },
+  {
+    "id": "code",
+    "title": "编程助手 · 五款工具对比与安装",
+    "requires": [],
+    "label": "编程助手",
+    "tag": "开发工具",
+    "summary": "Codex、Claude Code、Pi、Oh My Pi、DeepSeek Harness。按回车查看各自适合的任务。",
+    "note": "可新建练习目录或选可信项目。助手可能改文件，模型服务可能收费。",
+    "guide": {
+      "rank": 10,
+      "label": "帮我写代码"
+    }
+  },
+  {
+    "id": "cloud",
+    "title": "云端对话 · 连接兼容 API",
+    "requires": [
+      "providers"
+    ],
+    "label": "云端对话",
+    "tag": "已有密钥",
+    "summary": "选择服务商或输入 API 根地址，查询模型并开始聊天。",
+    "note": "需要兼容 Chat Completions 的接口。仅在隐藏提示中输入密钥，调用可能收费。",
+    "guide": {
+      "rank": 20,
+      "label": "我已有 API 密钥"
+    }
+  },
+  {
+    "id": "doctor",
+    "title": "环境检查与故障定位",
+    "requires": [],
+    "label": "环境检查",
+    "tag": "只读诊断",
+    "summary": "查看架构、磁盘、内存、系统工具和已安装组件。",
+    "note": "不修改系统设置。遇到下载或启动问题时，可以先从这里检查。",
+    "section": "维护",
+    "guide": {
+      "rank": 60,
+      "label": "检查这台电脑"
+    }
+  },
+  {
+    "id": "manage",
+    "title": "已安装组件与清理",
+    "requires": [],
+    "label": "组件管理",
+    "tag": "存储空间",
+    "summary": "查看启动器安装的独立组件，选择需要清理的版本。",
+    "note": "仅清理独立安装的组件。Scoop 管理的包请在 Scoop 菜单移除。"
+  },
+  {
+    "id": "quick",
+    "title": "新机向导",
+    "requires": [
+      "local",
+      "code",
+      "cloud",
+      "ideas"
+    ],
+    "label": "新机向导",
+    "tag": "从这里开始",
+    "summary": "从第一句示范开始，或选择写作、学习、编程和云端聊天。",
+    "note": "本机示范无需账号。需要下载时会先列出体积并询问。"
+  },
+  {
+    "id": "scoop",
+    "title": "Scoop 轻量包管理",
+    "label": "Scoop 包管理",
+    "requires": [],
+    "tag": "Windows",
+    "summary": "管理 CC Switch CLI、五款编程助手及 Node.js，使用独立目录。",
+    "note": "按需启用，可用离线包。不修改系统 PATH、已有 Scoop 配置或软件源。",
+    "shortcut": "S"
+  },
+  {
+    "id": "ideas",
+    "title": "日常任务示例",
+    "requires": [
+      "local"
+    ],
+    "tag": "本机演示",
+    "summary": "挑一个例子，看看 AI 怎样写通知、列清单或解释概念。",
+    "note": "示例只在本机发送。收到回答后，可以接着问。",
+    "guide": {
+      "rank": 40,
+      "label": "挑一个例子试试"
+    },
+    "shortcut": "T",
+    "section": "本机示范"
+  }
+]

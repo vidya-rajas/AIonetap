@@ -1,0 +1,37 @@
+[
+  {
+    "cmd": "codex",
+    "title": "Codex CLI",
+    "tag": "代码审查",
+    "summary": "适合用 OpenAI 模型读仓库、改代码和运行测试。可以先审阅变更，再决定是否应用。",
+    "note": "可用 ChatGPT 账号或 API Key。适合已有 OpenAI 工作流的项目。"
+  },
+  {
+    "cmd": "claude",
+    "title": "Claude Code",
+    "tag": "跨文件改动",
+    "summary": "适合用 Claude 梳理大型项目、规划重构并联动修改多个文件。可用 CLAUDE.md 约定项目规则。",
+    "note": "使用 Claude 账号或 API。Windows 部分功能需要 Git for Windows。"
+  },
+  {
+    "cmd": "pi",
+    "title": "Pi",
+    "tag": "精简可扩展",
+    "summary": "适合自己搭建工作流。基础工具负责读写、编辑和执行命令，模型、技能和扩展由你选择。",
+    "note": "计划模式和子代理可通过扩展补充。Windows 执行 Bash 命令需要 Bash 环境。"
+  },
+  {
+    "cmd": "omp",
+    "title": "Oh My Pi",
+    "tag": "内置协作工具",
+    "summary": "Pi 的增强分支。内置子代理和代码导航，适合把复杂任务拆开处理，减少手动装扩展的步骤。",
+    "note": "独立命令 omp，无需先安装 Pi。Windows x64 约 159 MB，部分功能依赖语言服务器。"
+  },
+  {
+    "cmd": "dsh",
+    "title": "DeepSeek Harness",
+    "tag": "浏览器工作台",
+    "summary": "适合在浏览器中使用 DeepSeek、管理会话和插件。启动 dsh web，只监听本机回环地址。",
+    "note": "使用候选版运行包，自带 Node 环境。首次在工作台配置服务，终端按 Ctrl+C 停止。"
+  }
+]

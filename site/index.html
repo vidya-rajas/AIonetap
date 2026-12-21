@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f1f4ed">
+<title>startAIonetap · 双击开始使用 AI</title>
+<style>
+:root{color-scheme:light;--ink:#172824;--soft:#50625b;--green:#176d51;--lime:#d5f68e;--paper:#f1f4ed;--line:#dbe3d8}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 system-ui,"Microsoft YaHei",sans-serif}
+main{width:min(860px,100% - 36px);margin:auto;padding:30px 0 46px}
+header{display:flex;align-items:center;gap:12px;font-weight:750;font-size:19px}
+.mark{display:grid;place-items:center;width:38px;height:38px;background:#173e33;color:var(--lime);border-radius:12px;font:700 19px Consolas,monospace}
+h1{font-size:clamp(36px,8vw,64px);line-height:1.08;letter-spacing:-.05em;margin:56px 0 13px}
+.lead{max-width:620px;color:var(--soft);font-size:18px;margin:0 0 28px}
+.download{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:24px 26px;border-radius:20px;background:#173e33;color:#fff;box-shadow:0 12px 30px #143d2b18}
+.download h2{font-size:22px;line-height:1.2;margin:0 0 7px}.download p{color:#c0d3c8;margin:0;font-size:14px}
+.button{flex:none;display:flex;align-items:center;justify-content:center;gap:12px;padding:15px 20px;border-radius:12px;background:var(--lime);color:#183627;text-decoration:none;font-weight:750;font-size:18px;min-height:56px}
+.button:hover{background:#e3ffad;transform:translateY(-1px)}.button:focus-visible,summary:focus-visible{outline:3px solid #55ae84;outline-offset:4px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:24px 0}
+.step{background:#fff;border:1px solid var(--line);border-radius:15px;padding:18px;min-height:128px}
+.step b{display:block;font-size:13px;color:var(--green);margin-bottom:10px;letter-spacing:.04em}
+.step strong{display:block;font-size:17px;line-height:1.35}.step small{display:block;color:var(--soft);margin-top:7px;line-height:1.5}
+.note{padding:14px 17px;border-left:4px solid #a7cc71;background:#e7eddf;border-radius:0 10px 10px 0;color:#36483d;font-size:14px}
+.note b{color:var(--ink)}
+details{margin-top:30px;border-top:1px solid var(--line);padding-top:16px}summary{cursor:pointer;color:var(--soft);font-weight:650}
+.advanced{margin-top:16px;padding:18px;border-radius:14px;background:#fff}.routes,.systems{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.routes button,.systems button{font:inherit;padding:8px 12px;border:1px solid var(--line);background:white;border-radius:9px;cursor:pointer;color:var(--ink)}
+.routes button[aria-pressed=true],.systems button[aria-pressed=true]{background:#e3f1df;border-color:#8ab49a}
+code{display:block;overflow-wrap:anywhere;padding:14px;border-radius:9px;background:#172824;color:#ecf7eb;font:14px/1.6 Consolas,monospace}
+.copy{margin-top:9px;padding:8px 12px;border:0;border-radius:8px;background:#e5eddf;cursor:pointer;font:inherit}
+footer{margin-top:24px;color:var(--soft);font-size:13px}footer a{color:inherit;margin-right:12px}
+@media(max-width:620px){main{width:min(100% - 28px,520px);padding-top:20px}h1{margin-top:42px}.lead{font-size:16px}
+.download{align-items:stretch;flex-direction:column;padding:21px}.button{width:100%}.steps{grid-template-columns:1fr;gap:9px}.step{min-height:0;padding:14px 16px}
+.step b{margin-bottom:4px}.step small{margin-top:3px}code{font-size:12px}}
+</style>
+<main>
+<header><span class="mark" aria-hidden="true">AI</span>startAIonetap</header>
+<h1>双击文件，<br>开始用 AI。</h1>
+<p class="lead">不用先装 Python，也不用先注册账号。下载一个小启动器，打开后选「帮我问第一句」。</p>
+<section class="download" aria-label="下载启动器">
+  <div><h2>Windows 启动器</h2><p>一个免安装 EXE · 大约 1 MB · Windows x64</p></div>
+  <a class="button" href="./startAIonetap.exe" download="startAIonetap.exe">下载启动器 <span aria-hidden="true">↓</span></a>
+</section>
+<section class="steps" aria-label="使用步骤">
+  <article class="step"><b>第 1 步 · 下载</b><strong>点绿色按钮</strong><small>浏览器会保存 startAIonetap.exe。</small></article>
+  <article class="step"><b>第 2 步 · 打开</b><strong>点下载好的文件</strong><small>在浏览器下载列表里点它。也可以在“下载”文件夹双击。</small></article>
+  <article class="step"><b>第 3 步 · 开始</b><strong>选第一张卡片</strong><small>按回车，再输入 y 确认下载 AI 模型。</small></article>
+</section>
+<p class="note"><b>模型另需下载约 668 MB。</b>完成后可断网聊天。本机对话不需要账号或 API 密钥。校园网或办公网可能会拦截 EXE 下载。</p>
+<details>
+  <summary>我想在 macOS / Linux 使用，或查看脚本命令</summary>
+  <div class="advanced">
+    <p>先选系统和用途，再复制命令。Windows 用户直接下载上方 EXE 会更简单。</p>
+    <div class="routes" role="group" aria-label="启动方式">
+      <button data-route="" aria-pressed="true">完整菜单</button><button data-route="/local">本地聊天</button><button data-route="/code">编程助手</button><button data-route="/cloud">云端聊天</button>
+    </div>
+    <div class="systems"><button id="win" aria-pressed="true">Windows PowerShell</button><button id="sh" aria-pressed="false">macOS / Linux</button></div>
+    <code id="command"></code><button class="copy" id="copy">复制命令</button>
+    <p><a id="source" href="./start.ps1">查看将要运行的脚本</a>。在线脚本需要确认域名可信。</p>
+  </div>
+</details>
+<footer>服务商和云端模型可能收费。<a href="https://mirrorz.org/">MirrorZ</a><a href="https://gitee.com/mirrors/cc-switch">CC Switch 预设来源</a></footer>
+</main>
+<script>
+const el=id=>document.getElementById(id), origin=location.origin, localFile=location.protocol==='file:';
+let route='',windows=/Windows/i.test(navigator.userAgent);
+for(const button of document.querySelectorAll('[data-route]'))button.onclick=()=>{
+ route=button.dataset.route;
+ for(const other of document.querySelectorAll('[data-route]'))other.setAttribute('aria-pressed',String(other===button));
+ select(windows);
+};
+function localCommand(win){
+ const file=new URL(win?'../start.cmd':'./start.sh',location.href);let path=decodeURIComponent(file.pathname);
+ if(file.hostname||/[\0-\x1f\x7f]/.test(path))return '';
+ const drive=/^\/[A-Za-z]:\//.test(path);if(drive)path=path.slice(1);
+ if(win){if(!drive||/[\u2018-\u201b]/.test(path))return '';return "& '"+path.replaceAll('/','\\').replaceAll("'","''")+"'"+(route?' '+route.slice(1):'');}
+ return (route?'STARTAI_RUN='+route.slice(1)+' ':'')+"bash '"+path.replaceAll("'","'\\''")+"'";
+}
+function select(win){
+ windows=win;el('win').setAttribute('aria-pressed',String(win));el('sh').setAttribute('aria-pressed',String(!win));
+ let command='';
+ if(localFile){try{command=localCommand(win)}catch{}el('source').href=win?'./start.ps1':'./start.sh';}
+ else if(location.protocol==='https:'||(location.protocol==='http:'&&['localhost','127.0.0.1','[::1]'].includes(location.hostname))){
+  command=win?'irm '+origin+route+' | iex':'curl -fsSL '+origin+route+' | bash';el('source').href=(win?'/win':'/sh')+route;
+ }
+ el('command').textContent=command||'请通过 HTTPS 或在本机打开此页面。';
+}
+el('win').onclick=()=>select(true);el('sh').onclick=()=>select(false);
+el('copy').onclick=async()=>{
+ try{await navigator.clipboard.writeText(el('command').textContent);el('copy').textContent='已复制'}
+ catch{const range=document.createRange();range.selectNodeContents(el('command'));const selection=getSelection();selection.removeAllRanges();selection.addRange(range);el('copy').textContent='请手动复制'}
+};
+select(windows);
+</script>
+</html>

@@ -1,0 +1,860 @@
+{
+  "providers": [
+    {
+      "name": "TokenPlus",
+      "category": "aggregator",
+      "entry": "https://www.tokenplus.cn/workspace",
+      "models": "",
+      "claude": "https://api.tokenplus.cn",
+      "codex": "https://api.tokenplus.cn/v1",
+      "example": "deepseek/deepseek-v4.1-flash-1017"
+    },
+    {
+      "name": "PackyCode",
+      "category": "third_party",
+      "entry": "https://www.packyapi.net",
+      "models": "",
+      "claude": "https://www.packyapi.net",
+      "codex": "https://www.packyapi.net/v1",
+      "example": "gpt-6.2-sol"
+    },
+    {
+      "name": "APINebula",
+      "category": "third_party",
+      "entry": "https://apinebula.cc",
+      "models": "",
+      "claude": "https://apinebula.cc",
+      "codex": "https://apinebula.cc/v1",
+      "example": "gpt-6.2-sol"
+    },
+    {
+      "name": "AICodeMirror",
+      "category": "third_party",
+      "entry": "https://www.aicodemirror.net",
+      "models": "",
+      "claude": "https://api.aicodemirror.net",
+      "codex": "https://api.aicodemirror.net/v1",
+      "example": "gpt-6.2-sol"
+    },
+    {
+      "name": "PatewayAI",
+      "category": "third_party",
+      "entry": "https://pateway.ai",
+      "models": "",
+      "claude": "https://api.pateway.ai",
+      "codex": "https://api.pateway.ai/v1",
+      "example": "gpt-6.2-sol"
+    },
+    {
+      "name": "Modelflare",
+      "category": "aggregator",
+      "entry": "https://modelflare.dev",
+      "models": "",
+      "claude": "https://modelflare.dev",
+      "codex": "https://modelflare.dev/v1",
+      "example": "gpt-6.2-sol"
+    },
+    {
+      "name": "hao.ai",
+      "category": "aggregator",
+      "entry": "https://hao.ai",
+      "models": "",
+      "claude": "https://api.hao.ai/anthropic",
+      "codex": "https://api.hao.ai/v1",
+      "example": "openai/gpt-6.2-sol"
+    },
+    {
+      "name": "StringAI",
+      "category": "aggregator",
+      "entry": "https://www.string.ink",
+      "models": "",
+      "claude": "https://www.string.ink",
+      "codex": "https://www.string.ink/v1",
+      "example": "gpt-6.2-sol"
+    },
+    {
+      "name": "FennoAI",
+      "category": "aggregator",
+      "entry": "https://api.fenno.ai",
+      "models": "",
+      "claude": "https://api.fenno.ai",
+      "codex": "https://api.fenno.ai",
+      "example": "gpt-6.2-sol"
+    },
+    {
+      "name": "RunAPI",
+      "category": "aggregator",
+      "entry": "https://runapi.site",
+      "models": "",
+      "claude": "https://runapi.site",
+      "codex": "https://runapi.site/v1",
+      "example": "gpt-6.2-sol"
+    },
+    {
+      "name": "ModelGo",
+      "category": "aggregator",
+      "entry": "https://modelgo.ai",
+      "models": "",
+      "claude": "https://api.modelgo.ai",
+      "codex": "https://api.modelgo.ai/v1",
+      "example": "gpt-6.2-sol"
+    },
+    {
+      "name": "OpenModel",
+      "category": "aggregator",
+      "entry": "https://www.openmodel.ai",
+      "models": "",
+      "claude": "https://api.openmodel.ai",
+      "codex": "https://api.openmodel.ai/v1",
+      "example": "gpt-6.2-sol"
+    },
+    {
+      "name": "GrooRoute Pro",
+      "category": "aggregator",
+      "entry": "https://grooroute.pro",
+      "models": "",
+      "claude": "https://grooroute.pro",
+      "codex": "https://grooroute.pro/v1",
+      "example": "gpt-6.2-sol"
+    },
+    {
+      "name": "BuyToken",
+      "category": "aggregator",
+      "entry": "https://buytoken.work",
+      "models": "",
+      "claude": "https://api.buytoken.work",
+      "codex": "https://api.buytoken.work/v1",
+      "example": "gpt-6.2-sol"
+    },
+    {
+      "name": "TokenFactory",
+      "category": "aggregator",
+      "entry": "https://console.tokenfactory.cn/login",
+      "models": "",
+      "claude": "https://api.tokenfactory.cn/anthropic",
+      "codex": "https://api.tokenfactory.cn/v1",
+      "example": "glm-5.3"
+    },
+    {
+      "name": "FluxA Token Plan",
+      "category": "aggregator",
+      "entry": "https://agentmarket.fluxapay.xyz/marketplace/tokenplans",
+      "models": "",
+      "claude": "https://api.baiduqianfan.ai/anthropic/tokenplan/team",
+      "codex": "https://api.baiduqianfan.ai/v2/tokenplan/team",
+      "example": "deepseek-v4.1-flash"
+    },
+    {
+      "name": "SudoCode.chat",
+      "category": "third_party",
+      "entry": "https://sudocode.chat",
+      "models": "",
+      "claude": "https://api.sudocode.chat",
+      "codex": "https://api.sudocode.chat/v1",
+      "example": "gpt-6.2-sol"
+    },
+    {
+      "name": "SudoCode.us",
+      "category": "third_party",
+      "entry": "https://sudocode.us",
+      "models": "",
+      "claude": "https://sudocode.us",
+      "codex": "https://sudocode.us/v1",
+      "example": "gpt-6.2-sol"
+    },
+    {
+      "name": "AIGoCode",
+      "category": "third_party",
+      "entry": "https://aigocode.net",
+      "models": "",
+      "claude": "https://api.aigocode.dev",
+      "codex": "https://api.aigocode.dev",
+      "example": "gpt-6.2-sol"
+    },
+    {
+      "name": "Qiniu",
+      "category": "aggregator",
+      "entry": "https://www.qiniu.com",
+      "models": "",
+      "claude": "https://api.qnaigc.com",
+      "codex": "https://api.qnaigc.com/bypass/openai/v1",
+      "example": "gpt-6.2-sol"
+    },
+    {
+      "name": "AICoding",
+      "category": "third_party",
+      "entry": "https://aicoding.inc",
+      "models": "",
+      "claude": "https://api.aicoding.inc",
+      "codex": "https://api.aicoding.inc",
+      "example": "gpt-6.2-sol"
+    },
+    {
+      "name": "SubRouter",
+      "category": "aggregator",
+      "entry": "https://subrouter.ai",
+      "models": "",
+      "claude": "https://subrouter.ai",
+      "codex": "https://subrouter.ai/v1",
+      "example": "gpt-6.2-sol"
+    },
+    {
+      "name": "OspreyAI",
+      "category": "aggregator",
+      "entry": "https://open.ospreyai.cn",
+      "models": "",
+      "claude": "https://open.ospreyai.cn",
+      "codex": "https://open.ospreyai.cn/v1",
+      "example": "gpt-6.2-sol"
+    },
+    {
+      "name": "Shengsuanyun",
+      "category": "aggregator",
+      "entry": "https://www.shengsuanyun.com/",
+      "models": "",
+      "claude": "https://router.shengsuanyun.com/api",
+      "codex": "https://router.shengsuanyun.com/api/v1",
+      "example": "openai/gpt-6.2-sol"
+    },
+    {
+      "name": "88API",
+      "category": "aggregator",
+      "entry": "https://88api.net",
+      "models": "",
+      "claude": "https://api.88api.net",
+      "codex": "https://api.88api.net/v1",
+      "example": "gpt-6.2-sol"
+    },
+    {
+      "name": "APIKEY.FUN",
+      "category": "third_party",
+      "entry": "https://apikey.fan",
+      "models": "",
+      "claude": "https://api.apikey.fan",
+      "codex": "https://api.apikey.fan/v1",
+      "example": "gpt-6.2-sol"
+    },
+    {
+      "name": "9527CODE",
+      "category": "aggregator",
+      "entry": "https://9527code.fun",
+      "models": "",
+      "claude": "https://9527code.fun",
+      "codex": "https://9527code.fun/v1",
+      "example": "gpt-6.2-sol"
+    },
+    {
+      "name": "ClaudeAPI",
+      "category": "aggregator",
+      "entry": "https://www.apito.ai",
+      "models": "",
+      "claude": "https://gw.apito.ai",
+      "codex": "",
+      "example": ""
+    },
+    {
+      "name": "Code0",
+      "category": "aggregator",
+      "entry": "https://code0.ai",
+      "models": "",
+      "claude": "https://code0.ai",
+      "codex": "https://code0.ai/v1",
+      "example": "gpt-6.2-sol"
+    },
+    {
+      "name": "TeamoRouter",
+      "category": "aggregator",
+      "entry": "https://teamorouter.com",
+      "models": "",
+      "claude": "https://api.teamorouter.com",
+      "codex": "https://api.teamorouter.com/v1",
+      "example": "gpt-6.2-sol"
+    },
+    {
+      "name": "PPIO",
+      "category": "aggregator",
+      "entry": "https://ppio.com",
+      "models": "",
+      "claude": "https://api.ppio.com/anthropic",
+      "codex": "https://api.ppio.com/openai/v1",
+      "example": "deepseek/deepseek-v4.1-flash"
+    },
+    {
+      "name": "ClaudeCN",
+      "category": "third_party",
+      "entry": "https://claudecn.top",
+      "models": "",
+      "claude": "https://claudecn.top",
+      "codex": "https://claudecn.top/v1",
+      "example": "gpt-6.2-sol"
+    },
+    {
+      "name": "SiliconFlow",
+      "category": "aggregator",
+      "entry": "https://cloud.siliconflow.cn/account/ak",
+      "models": "https://cloud.siliconflow.cn/models",
+      "claude": "https://api.siliconflow.cn",
+      "codex": "https://api.siliconflow.cn/v1",
+      "example": "deepseek-ai/DeepSeek-V4-Flash"
+    },
+    {
+      "name": "SiliconFlow en",
+      "category": "aggregator",
+      "entry": "https://cloud.siliconflow.com/account/ak",
+      "models": "https://cloud.siliconflow.com/models",
+      "claude": "https://api.siliconflow.com",
+      "codex": "https://api.siliconflow.com/v1",
+      "example": "MiniMaxAI/MiniMax-M3"
+    },
+    {
+      "name": "A6API",
+      "category": "aggregator",
+      "entry": "https://www.a6api.vip",
+      "models": "",
+      "claude": "https://api.a6api.vip",
+      "codex": "https://api.a6api.vip/v1",
+      "example": "gpt-6.2-sol"
+    },
+    {
+      "name": "Compshare",
+      "category": "aggregator",
+      "entry": "https://www.compshare.cn",
+      "models": "",
+      "claude": "https://api.modelverse.cn",
+      "codex": "https://api.modelverse.cn/v1",
+      "example": "gpt-6.2-sol"
+    },
+    {
+      "name": "Compshare Coding Plan",
+      "category": "aggregator",
+      "entry": "https://www.compshare.cn",
+      "models": "",
+      "claude": "https://cp.compshare.cn",
+      "codex": "https://cp.compshare.cn/v1",
+      "example": "gpt-6.2-sol"
+    },
+    {
+      "name": "CCSub",
+      "category": "aggregator",
+      "entry": "https://www.ccsub.net",
+      "models": "",
+      "claude": "https://www.ccsub.net",
+      "codex": "https://www.ccsub.net/v1",
+      "example": "gpt-6.2-sol"
+    },
+    {
+      "name": "SSSAiCode",
+      "category": "third_party",
+      "entry": "https://sssaicodeapi.com",
+      "models": "",
+      "claude": "https://node-hk.sssaicodeapi.com/api",
+      "codex": "https://node-hk.sssaicodeapi.com/api/v1",
+      "example": "gpt-6.2-sol"
+    },
+    {
+      "name": "SoleAPI",
+      "category": "aggregator",
+      "entry": "https://soleapi.com",
+      "models": "",
+      "claude": "https://soleapi.com",
+      "codex": "https://soleapi.com/v1",
+      "example": "gpt-6.2-sol"
+    },
+    {
+      "name": "Micu",
+      "category": "third_party",
+      "entry": "https://www.micuapi.ai",
+      "models": "",
+      "claude": "https://www.micuapi.ai",
+      "codex": "https://www.micuapi.ai/v1",
+      "example": "gpt-6.2-sol"
+    },
+    {
+      "name": "RightCode",
+      "category": "third_party",
+      "entry": "https://www.rightapi.ai",
+      "models": "",
+      "claude": "https://www.rightapi.ai/claude",
+      "codex": "https://www.rightapi.ai/codex/v1",
+      "example": "gpt-6.2-sol"
+    },
+    {
+      "name": "Cubence",
+      "category": "third_party",
+      "entry": "https://cubence.com",
+      "models": "",
+      "claude": "https://api.cubence.com",
+      "codex": "https://api.cubence.com/v1",
+      "example": "gpt-6.2-sol"
+    },
+    {
+      "name": "CrazyRouter",
+      "category": "third_party",
+      "entry": "https://www.crazyrouter.com",
+      "models": "",
+      "claude": "https://cn.crazyrouter.com",
+      "codex": "https://cn.crazyrouter.com/v1",
+      "example": "gpt-6.2-sol"
+    },
+    {
+      "name": "DMXAPI",
+      "category": "aggregator",
+      "entry": "https://www.dmxapi.cn",
+      "models": "",
+      "claude": "https://www.dmxapi.cn",
+      "codex": "https://www.dmxapi.cn/v1",
+      "example": "gpt-6.2-sol"
+    },
+    {
+      "name": "XycAi",
+      "category": "aggregator",
+      "entry": "https://xycai.us",
+      "models": "",
+      "claude": "https://apicdn.xycai.us",
+      "codex": "https://apicdn.xycai.us/v1",
+      "example": "gpt-6.2-sol"
+    },
+    {
+      "name": "AllTokens",
+      "category": "aggregator",
+      "entry": "https://alltokens.cc",
+      "models": "",
+      "claude": "https://alltokens.cc",
+      "codex": "https://alltokens.cc/v1",
+      "example": "gpt-6.2-sol"
+    },
+    {
+      "name": "AllTokens SI",
+      "category": "aggregator",
+      "entry": "https://alltokens.si",
+      "models": "",
+      "claude": "https://alltokens.si",
+      "codex": "https://alltokens.si/v1",
+      "example": "gpt-6.2-sol"
+    },
+    {
+      "name": "APIONE",
+      "category": "aggregator",
+      "entry": "https://apione.ai",
+      "models": "",
+      "claude": "https://api.apione.ai",
+      "codex": "https://api.apione.ai/v1",
+      "example": "gpt-6.2-sol"
+    },
+    {
+      "name": "FastAIToken",
+      "category": "aggregator",
+      "entry": "https://www.fastaitoken.com",
+      "models": "",
+      "claude": "https://www.fastaitoken.com",
+      "codex": "https://www.fastaitoken.com/v1",
+      "example": "gpt-6.2-sol"
+    },
+    {
+      "name": "Tu-zi",
+      "category": "aggregator",
+      "entry": "https://api.tu-zi.com/token",
+      "models": "",
+      "claude": "https://api.tu-zi.com",
+      "codex": "https://api.tu-zi.com/v1",
+      "example": "gpt-6.2-sol"
+    },
+    {
+      "name": "Amux",
+      "category": "aggregator",
+      "entry": "https://amux.ai",
+      "models": "",
+      "claude": "https://api.amux.ai",
+      "codex": "https://api.amux.ai/v1",
+      "example": "gpt-6.2-sol"
+    },
+    {
+      "name": "AtlasCloud",
+      "category": "aggregator",
+      "entry": "https://www.atlascloud.ai/console/coding-plan",
+      "models": "",
+      "claude": "https://api.atlascloud.ai",
+      "codex": "https://api.atlascloud.ai/v1",
+      "example": "zai-org/glm-5.3"
+    },
+    {
+      "name": "Soshow",
+      "category": "aggregator",
+      "entry": "https://aimarket.so-show.com/workbench/access-key",
+      "models": "",
+      "claude": "https://maas.so-show.com",
+      "codex": "https://maas.so-show.com/v1",
+      "example": "gpt-6.2-sol"
+    },
+    {
+      "name": "OpenCode Go",
+      "category": "third_party",
+      "entry": "https://opencode.ai/go",
+      "models": "",
+      "claude": "https://opencode.ai/zen/go",
+      "codex": "https://opencode.ai/zen/go/v1",
+      "example": "glm-5.3"
+    },
+    {
+      "name": "OpenCode Zen",
+      "category": "aggregator",
+      "entry": "https://opencode.ai/auth",
+      "models": "",
+      "claude": "https://opencode.ai/zen",
+      "codex": "https://opencode.ai/zen/v1",
+      "example": "gpt-6.2-sol"
+    },
+    {
+      "name": "ModelScope",
+      "category": "aggregator",
+      "entry": "https://modelscope.cn",
+      "models": "https://modelscope.cn/models",
+      "claude": "https://api-inference.modelscope.cn",
+      "codex": "https://api-inference.modelscope.cn/v1",
+      "example": "ZhipuAI/GLM-5.2"
+    },
+    {
+      "name": "AiHubMix",
+      "category": "aggregator",
+      "entry": "https://aihubmix.com",
+      "models": "",
+      "claude": "https://aihubmix.com",
+      "codex": "https://aihubmix.com/v1",
+      "example": "gpt-6.2-sol"
+    },
+    {
+      "name": "CherryIN",
+      "category": "aggregator",
+      "entry": "https://open.cherryin.ai/console/token",
+      "models": "",
+      "claude": "https://open.cherryin.net",
+      "codex": "https://open.cherryin.net/v1",
+      "example": "openai/gpt-6.2-sol"
+    },
+    {
+      "name": "RelaxyCode",
+      "category": "third_party",
+      "entry": "https://www.relaxycode.com",
+      "models": "",
+      "claude": "https://www.relaxycode.com",
+      "codex": "https://www.relaxycode.com/v1",
+      "example": "gpt-6.2-sol"
+    },
+    {
+      "name": "E-FlowCode",
+      "category": "third_party",
+      "entry": "https://e-flowcode.cc",
+      "models": "",
+      "claude": "https://e-flowcode.cc",
+      "codex": "https://e-flowcode.cc/v1",
+      "example": "gpt-6.2-sol"
+    },
+    {
+      "name": "OpenRouter",
+      "category": "aggregator",
+      "entry": "https://openrouter.ai/settings/keys",
+      "models": "https://openrouter.ai/models",
+      "claude": "https://openrouter.ai/api",
+      "codex": "https://openrouter.ai/api/v1",
+      "example": "openai/gpt-6.2-sol"
+    },
+    {
+      "name": "TheRouter",
+      "category": "aggregator",
+      "entry": "https://therouter.ai",
+      "models": "",
+      "claude": "https://api.therouter.ai",
+      "codex": "https://api.therouter.ai/v1",
+      "example": "openai/gpt-6.2-sol"
+    },
+    {
+      "name": "Baseten",
+      "category": "aggregator",
+      "entry": "https://app.baseten.co/settings/api_keys",
+      "models": "",
+      "claude": "https://inference.baseten.co",
+      "codex": "https://inference.baseten.co/v1",
+      "example": "zai-org/GLM-5.3"
+    },
+    {
+      "name": "Novita AI",
+      "category": "aggregator",
+      "entry": "https://novita.ai",
+      "models": "",
+      "claude": "https://api.novita.ai/anthropic",
+      "codex": "https://api.novita.ai/openai/v1",
+      "example": "zai-org/glm-5.3"
+    },
+    {
+      "name": "DeepInfra",
+      "category": "aggregator",
+      "entry": "https://deepinfra.com/dash/api_keys",
+      "models": "https://deepinfra.com/models",
+      "claude": "https://api.deepinfra.com/anthropic",
+      "codex": "https://api.deepinfra.com/v1",
+      "example": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    {
+      "name": "Vercel AI Gateway",
+      "category": "aggregator",
+      "entry": "https://vercel.com/ai-gateway",
+      "models": "https://vercel.com/ai-gateway/models",
+      "claude": "https://ai-gateway.vercel.sh/claude-code",
+      "codex": "https://ai-gateway.vercel.sh/codex/v1",
+      "example": "openai/gpt-6.2-sol"
+    },
+    {
+      "name": "Vercel Token Pass",
+      "category": "aggregator",
+      "entry": "https://vercel.com/docs/ai-gateway/token-pass",
+      "models": "",
+      "claude": "https://ai-gateway.vercel.sh/claude-code",
+      "codex": "https://ai-gateway.vercel.sh/codex/v1",
+      "example": "zai/glm-5.3"
+    },
+    {
+      "name": "Nebius Token Factory",
+      "category": "aggregator",
+      "entry": "https://tokenfactory.nebius.com/project/api-keys",
+      "models": "",
+      "claude": "https://api.tokenfactory.nebius.com",
+      "codex": "https://api.tokenfactory.nebius.com/v1",
+      "example": "zai-org/GLM-5.3"
+    },
+    {
+      "name": "ClinePass",
+      "category": "third_party",
+      "entry": "https://docs.cline.bot/getting-started/clinepass",
+      "models": "",
+      "claude": "https://api.cline.bot/api/v1",
+      "codex": "https://api.cline.bot/api/v1",
+      "example": "cline-pass/kimi-k3.1-pro"
+    },
+    {
+      "name": "Groq",
+      "category": "aggregator",
+      "entry": "https://console.groq.com/keys",
+      "models": "https://console.groq.com/docs/models",
+      "claude": "https://api.groq.com/openai/v1",
+      "codex": "https://api.groq.com/openai/v1",
+      "example": "openai/gpt-oss-120b"
+    },
+    {
+      "name": "Hugging Face",
+      "category": "aggregator",
+      "entry": "https://huggingface.co/inference/models",
+      "models": "https://huggingface.co/inference/models",
+      "claude": "https://router.huggingface.co",
+      "codex": "https://router.huggingface.co/v1",
+      "example": "zai-org/GLM-5.3:baseten"
+    },
+    {
+      "name": "Nvidia",
+      "category": "aggregator",
+      "entry": "https://build.nvidia.com/settings/api-keys",
+      "models": "https://build.nvidia.com/models",
+      "claude": "https://integrate.api.nvidia.com",
+      "codex": "https://integrate.api.nvidia.com/v1",
+      "example": "moonshotai/kimi-k2.6"
+    },
+    {
+      "name": "PIPELLM",
+      "category": "aggregator",
+      "entry": "https://code.pipellm.ai",
+      "models": "",
+      "claude": "https://cc-api.pipellm.ai",
+      "codex": "https://cc-api.pipellm.ai/v1",
+      "example": "gpt-6.2-sol"
+    },
+    {
+      "name": "JieKou AI",
+      "category": "aggregator",
+      "entry": "https://jiekou.ai/settings/key-management",
+      "models": "",
+      "claude": "https://api.jiekou.ai/anthropic",
+      "codex": "https://api.jiekou.ai/openai/v1",
+      "example": "claude-fable-5-1"
+    },
+    {
+      "name": "AICodeWith",
+      "category": "aggregator",
+      "entry": "https://aicodewith.ai",
+      "models": "",
+      "claude": "https://api.aicodewith.ai",
+      "codex": "https://api.aicodewith.ai/v1",
+      "example": "gpt-6.2-sol"
+    },
+    {
+      "name": "Command Code",
+      "category": "third_party",
+      "entry": "https://commandcode.ai/settings/keys",
+      "models": "",
+      "claude": "https://api.commandcode.ai/provider",
+      "codex": "https://api.commandcode.ai/provider/v1",
+      "example": "deepseek/deepseek-v4.1-flash"
+    },
+    {
+      "name": "OpenKodo",
+      "category": "third_party",
+      "entry": "https://openkodo.ai/dashboard/keys",
+      "models": "",
+      "claude": "https://api.openkodo.ai",
+      "codex": "https://api.openkodo.ai/v1",
+      "example": "deepseek-v4.1-flash-1214"
+    },
+    {
+      "name": "OpenDesign",
+      "category": "third_party",
+      "entry": "https://open-design.ai/cloud/api-keys",
+      "models": "",
+      "claude": "https://amr-link.open-design.ai",
+      "codex": "https://amr-link.open-design.ai/v1",
+      "example": "deepseek-v4.1-flash"
+    },
+    {
+      "name": "模力方舟",
+      "category": "aggregator",
+      "entry": "https://moark.com/dashboard/tokens",
+      "models": "",
+      "claude": "https://moark.com/anthropic",
+      "codex": "https://moark.com/v1",
+      "example": "deepseek-v4.1-flash"
+    },
+    {
+      "name": "SoruxGPT",
+      "category": "aggregator",
+      "entry": "https://ai.soruxgpt.com/console/token",
+      "models": "",
+      "claude": "https://ai.soruxgpt.com",
+      "codex": "https://ai.soruxgpt.com/v1",
+      "example": "gpt-6.2-sol"
+    },
+    {
+      "name": "SoruxGPT Coding Plan",
+      "category": "aggregator",
+      "entry": "https://app.soruxgpt.com",
+      "models": "",
+      "claude": "https://app.soruxgpt.com/api/cc",
+      "codex": "https://app.soruxgpt.com/api/codex",
+      "example": "gpt-6.2-sol"
+    },
+    {
+      "name": "IKunCode",
+      "category": "aggregator",
+      "entry": "https://api.ikuncode.ai/console/token",
+      "models": "",
+      "claude": "https://api.ikuncode.ai",
+      "codex": "https://api.ikuncode.ai/v1",
+      "example": "gpt-6.2-sol"
+    },
+    {
+      "name": "RunToken",
+      "category": "aggregator",
+      "entry": "https://www.runtoken.ai/console/token",
+      "models": "",
+      "claude": "https://www.runtoken.ai",
+      "codex": "https://www.runtoken.ai/v1",
+      "example": "gpt-6.2-sol"
+    },
+    {
+      "name": "BotCF",
+      "category": "aggregator",
+      "entry": "https://botcf.com/console/token",
+      "models": "",
+      "claude": "https://botcf.com",
+      "codex": "https://botcf.com/v1",
+      "example": "gpt-6.2-sol"
+    },
+    {
+      "name": "YYLX",
+      "category": "aggregator",
+      "entry": "https://app.yylx.io/keys",
+      "models": "",
+      "claude": "https://app.yylx.io",
+      "codex": "https://app.yylx.io/v1",
+      "example": "gpt-6.2-sol"
+    },
+    {
+      "name": "TokenFlux",
+      "category": "aggregator",
+      "entry": "https://tokenflux.com/keys",
+      "models": "",
+      "claude": "https://tokenflux.com",
+      "codex": "https://tokenflux.com/v1",
+      "example": "gpt-6.2-sol"
+    },
+    {
+      "name": "NekoCode",
+      "category": "aggregator",
+      "entry": "https://nekoapi.ai/token",
+      "models": "",
+      "claude": "https://nekoapi.ai",
+      "codex": "https://nekoapi.ai/v1",
+      "example": "gpt-6.2-sol"
+    },
+    {
+      "name": "AIComing",
+      "category": "aggregator",
+      "entry": "https://aicoming.top",
+      "models": "",
+      "claude": "https://api.aicoming.top",
+      "codex": "https://api.aicoming.top/v1",
+      "example": "gpt-6.2-sol"
+    },
+    {
+      "name": "Genesis",
+      "category": "aggregator",
+      "entry": "https://genesis.moi.matrixorigin.cn/taas/",
+      "models": "",
+      "claude": "https://token.moi.matrixorigin.cn",
+      "codex": "https://token.moi.matrixorigin.cn/v1",
+      "example": "kimi-k3"
+    },
+    {
+      "name": "TeamoRouter Claude",
+      "category": "aggregator",
+      "entry": "https://teamorouter.com",
+      "models": "",
+      "claude": "",
+      "codex": "",
+      "example": ""
+    },
+    {
+      "name": "Together AI",
+      "category": "aggregator",
+      "entry": "https://api.together.ai/settings/api-keys",
+      "models": "https://www.together.ai/models",
+      "claude": "",
+      "codex": "",
+      "example": ""
+    }
+  ],
+  "mirrors": {
+    "npm": [
+      [
+        "南京大学",
+        "https://repo.nju.edu.cn/npm/"
+      ],
+      [
+        "重庆大学",
+        "https://mirrors.cqu.edu.cn/npm/"
+      ]
+    ],
+    "pypi": [
+      [
+        "清华大学",
+        "https://mirrors.tuna.tsinghua.edu.cn/pypi/web/simple/"
+      ],
+      [
+        "北京外国语大学",
+        "https://mirrors.bfsu.edu.cn/pypi/web/simple/"
+      ]
+    ],
+    "scoop": [
+      [
+        "南京大学",
+        "https://mirror.nju.edu.cn/git/scoop/"
+      ]
+    ]
+  }
+}
