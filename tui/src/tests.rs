@@ -78,6 +78,33 @@ fn novice_cards_fill_the_screen() {
         );
     }
 }
+
+#[test]
+fn novice_card_borders_fit_narrow_terminals() {
+    for width in [80, 90, 100, 120] {
+        let app = App::new(false);
+        let mut terminal = Terminal::new(TestBackend::new(width, 24)).unwrap();
+        let mut hit = view::Hit::default();
+        terminal
+            .draw(|frame| hit = view::draw(frame, &app))
+            .unwrap();
+        assert_eq!(hit.cards.len(), 8, "width {width}");
+        let buffer = terminal.backend().buffer();
+        for (card, _) in &hit.cards {
+            assert_eq!(buffer[(card.x, card.y)].symbol(), "╭", "width {width}");
+            assert_eq!(
+                buffer[(card.x + card.width - 1, card.y)].symbol(),
+                "╮",
+                "top border overflows at width {width}"
+            );
+            assert_eq!(
+                buffer[(card.x + card.width - 1, card.y + card.height - 1)].symbol(),
+                "╯",
+                "bottom border overflows at width {width}"
+            );
+        }
+    }
+}
 #[test]
 fn directory_and_cloud() {
     let mut a = App::new(true);
@@ -166,7 +193,10 @@ fn bundled_licenses_are_discoverable() {
         "Apache License",
         "Windows x64 · Rust dependencies",
     ] {
-        assert!(text.contains(notice), "missing bundled license notice {notice}");
+        assert!(
+            text.contains(notice),
+            "missing bundled license notice {notice}"
+        );
     }
 }
 

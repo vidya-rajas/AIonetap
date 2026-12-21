@@ -109,6 +109,19 @@ fn draw_guide(f: &mut Frame, area: Rect, app: &App) -> Hit {
             } else {
                 Color::Rgb(52, 69, 87)
             };
+            let horizontal = if selected { '━' } else { '─' };
+            let top = format!(
+                "╭{}╮",
+                horizontal
+                    .to_string()
+                    .repeat(card.width.saturating_sub(2) as usize)
+            );
+            let bottom = format!(
+                "╰{}╯",
+                horizontal
+                    .to_string()
+                    .repeat(card.width.saturating_sub(2) as usize)
+            );
             f.render_widget(
                 Block::new()
                     .border_type(BorderType::Rounded)
@@ -117,16 +130,7 @@ fn draw_guide(f: &mut Frame, area: Rect, app: &App) -> Hit {
                 card,
             );
             let inner = inset(card, 2, 0);
-            write(
-                f,
-                row(card, 0),
-                if selected {
-                    "╭━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╮"
-                } else {
-                    "╭──────────────────────────────────────────────────╮"
-                },
-                edge,
-            );
+            write(f, row(card, 0), top, edge);
             write(
                 f,
                 row(inner, 0),
@@ -143,16 +147,7 @@ fn draw_guide(f: &mut Frame, area: Rect, app: &App) -> Hit {
                 },
                 MUTED,
             );
-            write(
-                f,
-                row(card, card.height.saturating_sub(1)),
-                if selected {
-                    "╰━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╯"
-                } else {
-                    "╰──────────────────────────────────────────────────╯"
-                },
-                edge,
-            );
+            write(f, row(card, card.height.saturating_sub(1)), bottom, edge);
             hit.cards.push((card, index));
         }
     }
